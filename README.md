@@ -17,3 +17,5 @@ Entry for the make.fun bounty **"Funniest One-Line Excuse for Being Late"**.
 ## How it works
 
 `main.py` writes the excuse to `/output/entry.txt` as a single line with no trailing newline.
+
+[Bounty page on make.fun](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
